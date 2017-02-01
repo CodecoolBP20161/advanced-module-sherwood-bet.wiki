@@ -1,7 +1,7 @@
 # Welcome to the advanced-module-sherwood-bet wiki!
 
 * [Description](https://github.com/CodecoolBP20161/advanced-module-sherwood-bet/wiki/Description)
-* Technologies
+* [Technologies](https://github.com/CodecoolBP20161/advanced-module-sherwood-bet/wiki/Tools,-technologies,-frameworks)
 * Setup
 * Routing
 * Logging
