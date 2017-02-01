@@ -2,7 +2,7 @@
 
 * [Description](https://github.com/CodecoolBP20161/advanced-module-sherwood-bet/wiki/Description)
 * [Technologies](https://github.com/CodecoolBP20161/advanced-module-sherwood-bet/wiki/Tools,-technologies,-frameworks)
-* Setup
+[Setup](https://github.com/CodecoolBP20161/advanced-module-sherwood-bet/wiki/Setup)
 * Routing
 * Logging
 * Commenting
