@@ -7,7 +7,7 @@
 
 ## "/signup" - post
 * requestJson = {username: "input", email: "input", password: "input"}
-* responseJson = {errors:["username", "email"]} lis can contain 0, 1 or 2 elements
+* responseJson = {errors:["username", "email"]} list can contain 0, 1 or 2 elements
 
 ## "/login" - post
 * requestJson = {username: "input", password: "input"}
