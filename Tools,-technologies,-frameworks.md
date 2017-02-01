@@ -11,4 +11,5 @@
 * JavaEE
 * Springboot
 * Hybernate
+* Spring Security
 * Postgres
