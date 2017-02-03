@@ -6,3 +6,4 @@
 * Routing
 * Logging
 * Commenting
+*How to run with command line : mvn package && java -jar target/sherwoodbet-0.0.1-SNAPSHOT.jar
