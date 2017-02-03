@@ -7,4 +7,4 @@
 * Logging
 * Commenting
 * How to run with command line : mvn package && java -jar target/sherwoodbet-0.0.1-SNAPSHOT.jar
-At the application.properties write your database username and password.
+Before this create an application.properties file to main/resources dictionary use application.template.properties content and write your database's username and password.
