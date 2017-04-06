@@ -8,3 +8,4 @@
 * Logging
 * Commenting
 * [How to run](https://github.com/CodecoolBP20161/advanced-module-sherwood-bet/wiki/how-to-run)
+* [Knowledge sharing](https://github.com/CodecoolBP20161/advanced-module-sherwood-bet/wiki/knowledge-sharing)
